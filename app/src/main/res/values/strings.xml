@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="responsible_person">Иванов И.И.</string>
+    <string name="responsible_label">Ответственный: %1$s</string>
+
+    <string name="crime_list_title">CriminalIntent</string>
+    <string name="crime_detail_title">Преступление</string>
+    <string name="suspect_list_title">Подозреваемые</string>
+    <string name="suspect_detail_title">Подозреваемый</string>
+
+    <string name="crime_title_label">ЗАГОЛОВОК</string>
+    <string name="crime_title_hint">Введите заголовок преступления</string>
+    <string name="crime_details_label">ДЕТАЛИ</string>
+    <string name="crime_category_label">КАТЕГОРИЯ</string>
+    <string name="crime_solved_label">Раскрыто</string>
+
+    <string name="choose_suspect">ВЫБРАТЬ ПОДОЗРЕВАЕМОГО</string>
+    <string name="send_crime_report">ОТПРАВИТЬ ОТЧЁТ</string>
+    <string name="call_suspect">ПОЗВОНИТЬ</string>
+    <string name="suspect_card_open">ОТКРЫТЬ КАРТОЧКУ</string>
+    <string name="delete_suspect">УДАЛИТЬ ИЗ СПИСКА</string>
+
+    <string name="crime_list_empty_title">Пока нет преступлений</string>
+    <string name="crime_list_empty_text">Нажмите «+», чтобы создать первое.</string>
+    <string name="suspect_list_empty_title">Список подозреваемых пуст</string>
+    <string name="suspect_list_empty_text">Выберите подозреваемого при редактировании преступления.</string>
+
+    <string name="add_crime">Новое</string>
+    <string name="suspects">Подозреваемые</string>
+    <string name="delete_crime">Удалить преступление</string>
+    <string name="delete_crime_confirm">Удалить это преступление?</string>
+    <string name="delete_suspect_confirm">Удалить подозреваемого из списка?</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">Понятно</string>
+
+    <string name="no_suspect">Подозреваемый не выбран</string>
+    <string name="no_phone">Телефон не указан</string>
+    <string name="without_title">Без названия</string>
+    <string name="family_unknown">не определена</string>
+
+    <string name="crime_report">%1$s! Преступление обнаружено %2$s. Категория: %3$s. %4$s %5$s</string>
+    <string name="crime_report_solved">Преступление раскрыто.</string>
+    <string name="crime_report_unsolved">Преступление не раскрыто.</string>
+    <string name="crime_report_no_suspect">Подозреваемый не указан.</string>
+    <string name="crime_report_suspect">Подозреваемый: %1$s.</string>
+    <string name="crime_report_subject">Отчёт о преступлении</string>
+    <string name="send_report">Отправить отчёт</string>
+    <string name="report_text_label">ТЕКСТ ОТЧЁТА</string>
+    <string name="suspect_info_label">ПОДОЗРЕВАЕМЫЙ</string>
+    <string name="crime_info_label">ПРЕСТУПЛЕНИЕ</string>
+    <string name="category_info_label">КАТЕГОРИЯ</string>
+
+    <string name="category_rule">Допустимые фамилии: %1$s</string>
+    <string name="category_rule_match">Фамилия «%1$s» подходит для категории «%2$s».</string>
+    <string name="category_rule_mismatch">Фамилия «%1$s» не подходит: для категории «%2$s» нужны фамилии %3$s.</string>
+    <string name="category_rule_mismatch_title">Нельзя отправить отчёт</string>
+
+    <string name="choose_suspect_first">Сначала выберите подозреваемого</string>
+    <string name="suspect_saved">Подозреваемый сохранён в списке</string>
+    <string name="suspect_deleted">Подозреваемый удалён из списка</string>
+    <string name="crime_deleted">Преступление удалено</string>
+    <string name="contact_read_error">Не удалось прочитать контакт</string>
+    <string name="contacts_permission_denied">Без доступа к контактам будет доступно только имя</string>
+    <string name="no_contacts_app">На устройстве нет приложения контактов</string>
+    <string name="no_dialer">На устройстве нет приложения для звонков</string>
+    <string name="no_send_app">Не найдено приложение для отправки отчёта</string>
+
+    <string name="category_admin">Административное</string>
+    <string name="category_criminal">Уголовное</string>
+    <string name="category_discipline">Дисциплинарное</string>
+</resources>

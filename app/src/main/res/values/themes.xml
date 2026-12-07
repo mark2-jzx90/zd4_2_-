@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CriminalIntent" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#4A4A4A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#333333</item>
+    </style>
+</resources>
